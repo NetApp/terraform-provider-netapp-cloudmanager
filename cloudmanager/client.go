@@ -179,7 +179,7 @@ func (c *Client) CallAWSInstanceCreate(occmDetails createAWSOCCMDetails) (string
 	}
 
 	log.Printf("Created instance %s", *runResult.Instances[0].InstanceId)
-	log.Print("After create intance - CallAWSInstanceCreate occmDetails name:", occmDetails.Name)
+	log.Print("After create instance - CallAWSInstanceCreate occmDetails name:", occmDetails.Name)
 	return *runResult.Instances[0].InstanceId, nil
 }
 

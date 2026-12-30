@@ -112,7 +112,7 @@ The following arguments are supported:
 * `client_id` - (Required, Forces new resource) The client ID of the Cloud Manager Connector. You can find the ID from a previous create Connector action as shown in the example, or from the Connector tab on [https://console.bluexp.netapp.com/](https://console.bluexp.netapp.com/).
 * `account_id` - (Required, Forces new resource) The NetApp account ID that the backup cloud will be associated with. You can find the account ID in the account tab of Cloud Manager at [https://console.bluexp.netapp.com/](https://console.bluexp.netapp.com/).
 * `cloud_provider` - (Required, Forces new resource) Need to be one of ['AWS', 'AZURE', 'GCP']
-* `region` - (Required, Forces new resource) The region where the working environment created.
+* `region` - (Required, Forces new resource) The region where the working environment is created.
 * `bucket`- (Optional, Forces new resource)
 * `ip_space` - (Optional, Forces new resource)
 * `backup_policy` - (Optional)

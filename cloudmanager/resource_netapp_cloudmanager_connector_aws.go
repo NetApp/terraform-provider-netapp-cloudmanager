@@ -218,7 +218,7 @@ func resourceOCCMAWSCreate(d *schema.ResourceData, meta interface{}) error {
 			if err != nil {
 				return fmt.Errorf("cannot read certificate file: %s", err)
 			}
-			// endcode certificate
+			// encode certificate
 			encodedCertificate := base64.StdEncoding.EncodeToString(b)
 			log.Printf("CFile: %s, Org cert: %s, encoded cert: %s", cFile.(string), string(b), string(encodedCertificate))
 			proxyCertificates = append(proxyCertificates, encodedCertificate)
@@ -490,7 +490,7 @@ func resourceOCCMAWSUpdate(d *schema.ResourceData, meta interface{}) error {
 		oldTags := old.(*schema.Set)
 		newTags := new.(*schema.Set)
 		addModifyTags := newTags.Difference(oldTags)
-		// the firt difference function gives the set that only in old tags but not in new tags, which includes tags to be deleted or updated.
+		// the first difference function gives the set that is only in old tags but not in new tags, which includes tags to be deleted or updated.
 		// the second difference function excludes the tags to be modified.
 		deleteTags := oldTags.Difference(newTags)
 		deleteTags = deleteTags.Difference(addModifyTags)
@@ -526,7 +526,7 @@ func resourceOCCMAWSUpdate(d *schema.ResourceData, meta interface{}) error {
 				HTTPEndpoint:            &httpEndpoint,
 			}
 		} else {
-			return fmt.Errorf("error updataing occm: the length of instance_metadata can not be more than 1. Current length: %d", instanceMetaData.Len())
+			return fmt.Errorf("error updating occm: the length of instance_metadata can not be more than 1. Current length: %d", instanceMetaData.Len())
 		}
 	}
 

@@ -490,7 +490,7 @@ func (c *Client) getAWSInstance(occmDetails createAWSOCCMDetails, id string) (ec
 	return ec2.Instance{}, nil
 }
 
-// TODO: move this general function out of this file, As it is sepefic to AWS
+// TODO: move this general function out of this file, As it is specific to AWS
 func (c *Client) createOCCM(occmDetails createAWSOCCMDetails, proxyCertificates []string, clientID string) (OCCMMResult, error) {
 	log.Printf("createOCCM %s %s", occmDetails.Name, clientID)
 	if occmDetails.AMI == "" {
@@ -680,7 +680,7 @@ func (c *Client) updateOCCM(occmDetails createAWSOCCMDetails, proxyCertificates 
 		}
 		occmDetails.AMI = ami
 	}
-	//No documentation on the follwing code. It was working until the time instance update was added. The error is:
+	//No documentation on the following code. It was working until the time instance update was added. The error is:
 	//	code: 403, message: Action not allowed for user
 
 	// var registerAgentTOService registerAgentTOServiceRequest

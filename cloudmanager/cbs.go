@@ -266,7 +266,7 @@ func (c *Client) createCBS(cbs cbsRequest, clientID string) (cbsAPICallResult, e
 	return result, nil
 }
 
-// enbale backup for single or multiple volumes
+// enable backup for single or multiple volumes
 func (c *Client) enableBackupForSingleORMultipleVolumes(cbs cbsRequest, cbsVolume cbsVolumeRequest, clientID string, volumesIDNameMap map[string]map[string]string) (cbsAPICallResult, error) {
 	log.Print("enableBackupForSingleORMultipleVolumes...")
 

@@ -135,7 +135,7 @@ The following arguments are supported:
 
 * `capacity_package_name` - (Optional) The capacity package name: ['Essential', 'Professional', 'Freemium']. Default is 'Essential'.
 * `instance_type` - (Optional) The instance type to use, which depends on the license type: Explore:['m5.xlarge'], Standard:['m5.2xlarge','r5.xlarge'], Premium:['m5.4xlarge','r5.2xlarge','c4.8xlarge'], BYOL: all instance types defined for PayGo. For more supported instance types, refer to Cloud Volumes ONTAP Release Notes. The default is 'm5.2xlarge'.
-* `platform_serial_number` - (Optional, Forces new resource) The serial number for the cluster. This is required when 'license_type' is set 'cot-premium-byol'.
+* `platform_serial_number` - (Optional, Forces new resource) The serial number for the cluster. This is required when 'license_type' is set to 'cot-premium-byol'.
 * `capacity_tier` - (Optional, Forces new resource) Whether to enable data tiering for the first data aggregate: ['S3','NONE']. The default is 'S3'.
 * `tier_level` - (Optional) The tiering level when 'capacity_tier' is set to 'S3' ['normal','ia','ia-single','intelligent']. The default is 'normal'.
 * `saas_subscription_id` - (Optional, Forces new resource) SaaS Subscription ID. It is needed if the subscription is not paygo type.
@@ -167,7 +167,7 @@ The following arguments are supported:
 * `route_table_ids` - (Optional) For HA FloatingIP, the list of route table IDs that will be updated with the floating IPs.
 * `upgrade_ontap_version` - (Optional) Indicates whether to upgrade ontap image with `ontap_version`. To upgrade ontap image, `ontap_version` cannot be 'latest' and `use_latest_version` needs to be false. The available versions can be found in BlueXP UI. Click the CVO -> click **New Version Available** under **Notifications** -> the latest available version will be shown. The list of available versions can be found in **Select older versions**. Update the `ontap_version` by follow the naming conversion.
 * `mediator_security_group_id` - (Optional, Forces new resource) For HA only, mediator security group id.
-* `assume_role_arn` - (Optional, Forces new resource) For HA only, Amazon Resource Name ARN of an AWS Identity and Access Management IAM role that has created in the VPC owner account. For example, "arn:aws:iam::61239912384567:role/mediator_role_assume_fromdev"
+* `assume_role_arn` - (Optional, Forces new resource) For HA only, Amazon Resource Name ARN of an AWS Identity and Access Management IAM role that was created in the VPC owner account. For example, "arn:aws:iam::61239912384567:role/mediator_role_assume_fromdev"
 * `retries` - (Optional) The number of attempts to wait for the completion of creating the CVO with 60 seconds apart for each attempt. For HA, this value is incremented by 30. The default is '60'.
 * `worm_retention_period_length` - (Optional) WORM retention period length. Can be set at creation or enabled on existing CVOs via in-place update. Once set, WORM retention cannot be modified (immutable). Must be specified together with `worm_retention_period_unit`. When WORM is enabled, `capacity_tier` must be 'S3' or 'NONE' - if using WORM, set to 'NONE' as data tiering and WORM are mutually exclusive.
 * `worm_retention_period_unit` - (Optional) WORM retention period unit: ['years','months','days','hours','minutes','seconds']. Must be specified together with `worm_retention_period_length`.

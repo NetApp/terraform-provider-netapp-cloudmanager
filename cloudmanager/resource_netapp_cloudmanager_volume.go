@@ -1054,7 +1054,7 @@ func resourceCVOVolumeUpdate(d *schema.ResourceData, meta interface{}) error {
 		if _, ok := d.GetOk("export_policy_rule_access_control"); ok {
 			exportPolicyRuleAccessControlOK = true
 		}
-		// example of export poliy info for update.
+		// example of export policy info for update.
 		// "exportPolicyInfo": {
 		// 	"ips": [
 		// 	  "0.0.0.0",
