@@ -243,7 +243,7 @@ func resourceOCCMGCPCreate(d *schema.ResourceData, meta interface{}) error {
 			if err != nil {
 				return fmt.Errorf("cannot read certificate file: %s", err)
 			}
-			// endcode certificate
+			// encode certificate
 			encodedCertificate := base64.StdEncoding.EncodeToString(b)
 			log.Printf("CFile: %s, Org cert: %s, encoded cert: %s", cFile.(string), string(b), string(encodedCertificate))
 			proxyCertificates = append(proxyCertificates, encodedCertificate)

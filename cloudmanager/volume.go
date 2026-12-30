@@ -162,7 +162,7 @@ type accessControl struct {
 	Users      []string `structs:"users,omitempty"`
 }
 
-// cifs volume response has different strcuture comparing to cifs create.
+// cifs volume response has different structure compared to cifs create.
 type shareInfoResponse struct {
 	ShareName         string                      `json:"shareName"`
 	AccessControlList []accessControlListResponse `json:"accessControlList"`
@@ -559,7 +559,7 @@ func (c *Client) checkCifsExists(workingEnvironmentType string, id string, svm s
 	}
 	statusCode, response, _, err := c.CallAPIMethod("GET", baseURL, nil, c.Token, hostType, clientID)
 	if err != nil {
-		log.Print("chkeckCifsExists request failed ", statusCode)
+		log.Print("checkCifsExists request failed ", statusCode)
 		return false, err
 	}
 	responseError := apiResponseChecker(statusCode, response, "checkCifsExists")
@@ -567,7 +567,7 @@ func (c *Client) checkCifsExists(workingEnvironmentType string, id string, svm s
 		return false, responseError
 	}
 	if err := json.Unmarshal(response, &result); err != nil {
-		log.Print("Failed to unmarshall response from chkeckCifsExists ", err)
+		log.Print("Failed to unmarshall response from checkCifsExists ", err)
 		return false, err
 	}
 	if len(result) > 0 {

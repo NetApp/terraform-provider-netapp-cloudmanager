@@ -63,7 +63,7 @@ The following arguments are supported:
 * `size_unit` - (Required) ['Byte' or 'KB' or 'MB' or 'GB' or 'TB'].
 * `client_id` - (Required) The client ID of the Cloud Manager Connector. You can find the ID from a previous created Connector action as shown in the example, or from the Connector tab on [https://console.bluexp.netapp.com/](https://console.bluexp.netapp.com/).
 * `enable_storage_efficiency` - (Optional) Enable storage efficiency.
-* `export__policy_type` - (Optional) The export policy type. (NFS protocol parameters)
+* `export_policy_type` - (Optional) The export policy type. (NFS protocol parameters)
 * `export_policy_ip` - (Optional) Custom export policy list of IPs. (NFS protocol parameters)
 * `export_policy_nfs_version` - (Optional) Export policy protocol. (NFS protocol parameters)
 * `snapshot_policy_name` - (Optional) Snapshot policy name. The default is 'default'. (NFS protocol parameters)

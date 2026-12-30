@@ -53,7 +53,7 @@ The following arguments are supported:
 * `subnet_id` - (Optional, Forces new resource) The name of the subnet for the virtual machine. The default value is "Default". Two formats are supported: either <subnetID> or projects/<projectID>/regions/<region>/subnetworks/<subnetID>. 
 * `network_project_id` - (Optional, Forces new resource) The project id in GCP associated with the Subnet. If not provided, it’s assumed that the Subnet is within the previously specified project id.
 * `machine_type` - (Optional, Forces new resource) The machine_type for the Connector VM. The default value is "n2-standard-8"
-* `firewall_tags` - (Optional, Forces new resource) Indicates whether to add firewall_tags to the connector VM (HTTP and HTTP). The default is "true". If true, "firewall-tag-bvsu", "http-server", "https-server" are set as tags, and they can't be managed using tag options.
+* `firewall_tags` - (Optional, Forces new resource) Indicates whether to add firewall_tags to the connector VM (HTTP and HTTPS). The default is "true". If true, "firewall-tag-bvsu", "http-server", "https-server" are set as tags, and they can't be managed using tag options.
 * `associate_public_ip` - (Optional, Forces new resource) Indicates whether to associate a public IP address to the virtual machine. The default is "true"
 * `proxy_url` - (Optional, Forces new resource) The proxy URL, if using a proxy to connect to the internet.
 * `proxy_user_name` - (Optional, Forces new resource) The proxy user name, if using a proxy to connect to the internet.

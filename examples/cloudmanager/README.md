@@ -25,7 +25,7 @@ You can either clone the entire
 edit the `terraform.tfvars.example` file, populating the fields with the
 relevant values, and then rename it to `terraform.tfvars`. Don't forget to
 configure your endpoint and credentials by either adding them to the
-`provider.tf` file, or by using enviornment variables. See
+`provider.tf` file, or by using environment variables. See
 [here][ref-tf-netapp-cloudmanager-provider-settings] for a reference on provider-level
 configuration values.
 

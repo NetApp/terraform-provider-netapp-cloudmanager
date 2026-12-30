@@ -20,7 +20,7 @@ type configStruct struct {
 	ConnectorHost      string
 }
 
-// Client is the main function to connect to the APi
+// Client is the main function to connect to the API
 func (c *configStruct) clientFun() (*Client, error) {
 	var client *Client
 	if c.Environment == "prod" {

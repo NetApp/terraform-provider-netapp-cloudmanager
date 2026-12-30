@@ -222,7 +222,7 @@ type modifyUserTagsRequest struct {
 	Tags []userTags `structs:"tags"`
 }
 
-// setPasswordRequest the input for for setting password
+// setPasswordRequest the input for setting password
 type setPasswordRequest struct {
 	Password string `structs:"password"`
 }
@@ -906,7 +906,7 @@ func (c *Client) getAWSFSXByName(name string, tenantID string, clientID string, 
 	return "", nil
 }
 
-// read working environemnt information and return the details
+// read working environment information and return the details
 func (c *Client) getWorkingEnvironmentDetailForSnapMirror(d *schema.ResourceData, clientID string, isSaas bool, connectorIP string) (workingEnvironmentInfo, workingEnvironmentInfo, error) {
 	var sourceWorkingEnvDetail workingEnvironmentInfo
 	var destWorkingEnvDetail workingEnvironmentInfo
@@ -1138,7 +1138,7 @@ func (c *Client) getWorkingEnvironmentProperties(apiRoot string, id string, fiel
 		log.Print("Failed to unmarshall response from getWorkingEnvironmentProperties ", err)
 		return workingEnvironmentOntapClusterPropertiesResponse{}, err
 	}
-	log.Printf("Get cvo properities result %+v", result)
+	log.Printf("Get cvo properties result %+v", result)
 	return result, nil
 }
 
@@ -1642,7 +1642,7 @@ func (c *Client) upgradeOntapVersionAvailable(apiRoot string, id string, ontapVe
 		}
 		return "", fmt.Errorf("working environment %s: ontap version %s is not in the upgrade versions list (%+v)", id, ontapVersion, upgradeOntapVersions)
 	}
-	return "", fmt.Errorf("working environment %s: no upgrade version availble", id)
+	return "", fmt.Errorf("working environment %s: no upgrade version available", id)
 }
 
 func (c *Client) setOCCMConfig(request configValuesUpdateRequest, clientID string, isSaas bool, occmDetails createOCCMDetails) error {
